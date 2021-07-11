@@ -1,1 +1,0 @@
-[1.ProcessingSequencingFiles](https://github.com/waldirmbf/BerbelFilho_etal_KryptolebiasHybridisation/tree/master/1.ProcessingSequencingFiles)
